@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="100%" height="100%" fill="#fff8ee"/>
+  <path d="M20 80 L100 80 L70 30 L40 30 Z" fill="#ffd89b" stroke="#e0993b" stroke-width="2"/>
+  <circle cx="55" cy="60" r="6" fill="#f4a261"/>
+  <circle cx="75" cy="68" r="4" fill="#f4a261"/>
+  <text x="60" y="104" text-anchor="middle" font-size="10" fill="#6b3f00" font-family="sans-serif">Cheese</text>
+</svg>

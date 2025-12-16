@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Store of Jalal</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts for Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <h1 class="brand" data-i18n="brand">Store of Jalal</h1>
+      <nav class="top-nav" id="topNav">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="index.html#topSales" data-i18n="nav_featured">Featured</a>
+        <a href="index.html#products" data-i18n="nav_shop">Shop</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+        <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="header-right">
+        <button id="langToggle" class="lang-btn" aria-label="Switch Language">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </button>
+        <button class="search-btn">🔍</button>
+        <div class="cart-icon" id="cartToggle">🛒 <span id="cartCount">0</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main style="flex-direction: column;">
+    <section class="page-hero">
+      <h1>About Store of Jalal</h1>
+      <p>Learn more about our mission and values</p>
+    </section>
+
+    <section class="about">
+      <div class="about-content">
+        <h2>Our Story</h2>
+        <p>Store of Jalal was founded with a simple mission: to bring natural, high-quality products directly from
+          trusted farms and producers to your table.</p>
+
+        <h3>Our Mission</h3>
+        <p>We source the finest honey, premium olive oil, and artisan cheese from carefully selected suppliers. Each
+          product is handpicked to ensure quality, freshness, and authentic taste.</p>
+
+        <h3>Our Values</h3>
+        <ul>
+          <li><strong>Quality First:</strong> We never compromise on the quality of our products.</li>
+          <li><strong>Transparency:</strong> Clear pricing and honest communication with every customer.</li>
+          <li><strong>Sustainability:</strong> Supporting local farms and sustainable practices.</li>
+          <li><strong>Customer Care:</strong> Friendly support and quick resolution to any concerns.</li>
+        </ul>
+
+        <h3>Why Choose Us?</h3>
+        <p>
+          With our WhatsApp-based ordering system, shopping has never been easier. Order directly, chat with our team,
+          and arrange convenient payment and delivery.
+          We're committed to making authentic, natural products accessible to everyone.
+        </p>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>Ready to Shop?</h2>
+      <p>Browse our products and order your favorites today.</p>
+      <a class="btn primary large" href="index.html#products">Start Shopping</a>
+    </section>
+
+    <aside class="cart" id="cart">
+      <h2 data-i18n="cart_title">Your Cart</h2>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-summary">
+        <div><span data-i18n="cart_total_label">Total:</span> <strong id="cartTotal">$0.00</strong></div>
+        <button id="checkoutBtn" class="btn primary" data-i18n="btn_checkout">Checkout via WhatsApp</button>
+      </div>
+    </aside>
+    <div class="cart-overlay" id="cartOverlay"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Store of Jalal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

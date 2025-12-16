@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Store — Honey, Oil, Cheese</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts for Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <h1 class="brand" data-i18n="brand">Store of Jalal</h1>
+      <nav class="top-nav" id="topNav">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="index.html#topSales" data-i18n="nav_featured">Featured</a>
+        <a href="index.html#products" data-i18n="nav_shop">Shop</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+        <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="header-right">
+        <div class="language-selector">
+          <select id="languageSelect" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+          </select>
+        </div>
+        <button class="search-btn">🔍</button>
+        <div class="cart-icon" id="cartToggle">🛒 <span id="cartCount">0</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="modern-hero">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+      </div>
+      <div class="modern-hero-inner">
+        <div class="hero-left">
+          <p class="overline" data-i18n="hero_overline">Premium Collection</p>
+          <h1 data-i18n="hero_title">Natural, Fresh &amp; Handmade</h1>
+          <p class="lead" data-i18n="hero_desc">Discover our selection of honey, olive oil and artisan cheese — crafted
+            with care and
+            delivered fresh to your door.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn primary large" data-i18n="btn_shop">Shop Products</a>
+            <a href="contact.html" class="btn ghost" data-i18n="btn_contact">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <img src="images/R.jpeg" alt="Featured product" />
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-categories">
+      <h2 class="section-title" data-i18n="sec_categories">Featured Categories</h2>
+      <div class="categories-grid">
+        <div class="category-card">
+          <img src="images/hoeny.png" alt="Honey" />
+          <h3 data-i18n="cat_honey">Honey</h3>
+          <p data-i18n="sub_honey">Premium Selection</p>
+          <div class="cat-actions">
+            <button class="btn" data-id="honey" data-i18n="btn_add">Add to cart</button>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="images/oil.jpeg" alt="Oil" />
+          <h3 data-i18n="cat_oil">Olive Oil</h3>
+          <p data-i18n="sub_oil">Extra Virgin</p>
+          <div class="cat-actions">
+            <button class="btn" data-id="oil" data-i18n="btn_add">Add to cart</button>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="images/chesse.jpeg" alt="Cheese" />
+          <h3 data-i18n="cat_cheese">Cheese</h3>
+          <p data-i18n="sub_cheese">Artisan Selection</p>
+          <div class="cat-actions">
+            <button class="btn" data-id="cheese" data-i18n="btn_add">Add to cart</button>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="images/jam.svg" alt="Jam" />
+          <h3 data-i18n="cat_jam">Strawberry Jam</h3>
+          <p data-i18n="sub_jam">Homemade flavor</p>
+          <div class="cat-actions">
+            <button class="btn" data-id="jam" data-i18n="btn_add">Add to cart</button>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="images/butter.svg" alt="Butter" />
+          <h3 data-i18n="cat_butter">Creamy Butter</h3>
+          <p data-i18n="sub_butter">Rich & smooth</p>
+          <div class="cat-actions">
+            <button class="btn" data-id="butter" data-i18n="btn_add">Add to cart</button>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="images/tea.svg" alt="Herbal Tea" />
+          <h3 data-i18n="cat_tea">Herbal Tea</h3>
+          <p data-i18n="sub_tea">Relaxing blend</p>
+          <div class="cat-actions">
+            <button class="btn" data-id="herbaltea" data-i18n="btn_add">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="top-sales" id="topSales">
+      <h2 class="section-title" data-i18n="sec_top_sales">Top Sales</h2>
+      <button id="scrollTopSales" class="scroll-top-sales-btn" style="display:none" data-i18n="btn_scroll">&#8594;
+        Scroll</button>
+      <div id="topSalesList" class="top-sales-list"></div>
+    </section>
+
+    <section class="products-section">
+      <h2 class="section-title" data-i18n="sec_prod_overview">Product Overview</h2>
+      <nav class="categories" id="categories"></nav>
+
+      <div id="products" class="products"></div>
+    </section>
+
+  </main>
+
+
+  <!-- Cart (slide-in sidebar) -->
+  <aside class="cart" id="cart">
+    <h2 data-i18n="cart_title">Your Cart</h2>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-summary">
+      <div><span data-i18n="cart_total_label">Total:</span> <strong id="cartTotal">$0.00</strong></div>
+      <button id="checkoutBtn" class="btn primary" data-i18n="btn_checkout">Checkout via WhatsApp</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-container">
+      <button class="close-search" id="closeSearch">✕</button>
+      <h2 data-i18n="search_title">Search Store</h2>
+      <input type="text" id="searchInput" placeholder="Search for honey, oil, cheese..." autocomplete="off">
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <small data-i18n="footer_text">Contact merchant via WhatsApp to complete payment.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
